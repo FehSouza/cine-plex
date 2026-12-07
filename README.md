@@ -75,6 +75,6 @@ yarn dev
 
 &nbsp;
 
-## Link Vercel
+## Link
 
 https://cine-plex-2026.netlify.app/
