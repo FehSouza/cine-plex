@@ -2,7 +2,7 @@ import test, { expect } from '@playwright/test'
 
 test.describe('Department', () => {
   test('Deve ter um título na página', async ({ page }) => {
-    await page.goto('https://cine-plex.vercel.app/')
+    await page.goto('https://cine-plex-2026.netlify.app/')
     const navbar = page.getByTestId('navbar')
     const department = navbar.getByTestId('depart-1')
     await department.click()
@@ -12,7 +12,7 @@ test.describe('Department', () => {
   })
 
   test('Deve existir pelo menos um filme na página', async ({ page }) => {
-    await page.goto('https://cine-plex.vercel.app/')
+    await page.goto('https://cine-plex-2026.netlify.app/')
     const navbar = page.getByTestId('navbar')
     const department = navbar.getByTestId('depart-1')
     await department.click()
@@ -25,7 +25,7 @@ test.describe('Department', () => {
   })
 
   test('Deve navegar para outra página ao clicar em um filme', async ({ page }) => {
-    await page.goto('https://cine-plex.vercel.app/')
+    await page.goto('https://cine-plex-2026.netlify.app/')
     const navbar = page.getByTestId('navbar')
     const department = navbar.getByTestId('depart-1')
     await department.click()
@@ -52,7 +52,7 @@ test.describe('Department', () => {
   })
 
   test('Se existir paginação, deve trocar de página ao clicar nas arrows', async ({ page }) => {
-    await page.goto('https://cine-plex.vercel.app/')
+    await page.goto('https://cine-plex-2026.netlify.app/')
     const navbar = page.getByTestId('navbar')
     const department = navbar.getByTestId('depart-1')
     await department.click()
@@ -86,7 +86,7 @@ test.describe('Department', () => {
   })
 
   test('Se existir paginação, deve trocar de página ao clicar nos números', async ({ page }) => {
-    await page.goto('https://cine-plex.vercel.app/')
+    await page.goto('https://cine-plex-2026.netlify.app/')
     const navbar = page.getByTestId('navbar')
     const department = navbar.getByTestId('depart-1')
     await department.click()

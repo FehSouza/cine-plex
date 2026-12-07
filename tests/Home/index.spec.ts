@@ -2,7 +2,7 @@ import test, { expect } from '@playwright/test'
 
 test.describe('Home', () => {
   test('Carrossel principal - deve ser renderizado com arrows funcionais', async ({ page }) => {
-    await page.goto('https://cine-plex.vercel.app/')
+    await page.goto('https://cine-plex-2026.netlify.app/')
     const carousel = page.getByTestId('main-banner')
     await expect(carousel).toBeVisible()
 
@@ -39,7 +39,7 @@ test.describe('Home', () => {
   })
 
   test('Carrossel principal - deve navegar ao clicar em algum banner', async ({ page }) => {
-    await page.goto('https://cine-plex.vercel.app/')
+    await page.goto('https://cine-plex-2026.netlify.app/')
     const carousel = page.getByTestId('main-banner')
     const card = carousel.getByTestId('main-banner-card-0')
     await expect(card).toBeVisible()
@@ -50,7 +50,7 @@ test.describe('Home', () => {
     await card.click()
     await page.waitForSelector('[data-testid="movie-page-title"]')
 
-    expect(page.url()).not.toBe('https://cine-plex.vercel.app/')
+    expect(page.url()).not.toBe('https://cine-plex-2026.netlify.app/')
     const pageTitle = page.getByTestId('movie-page-title')
     await expect(pageTitle).toBeVisible()
     const pageTitleText = await pageTitle.textContent()
@@ -58,13 +58,13 @@ test.describe('Home', () => {
   })
 
   test('Carrossel secundário - deve renderizar pelo menos um carrossel secundário', async ({ page }) => {
-    await page.goto('https://cine-plex.vercel.app/')
+    await page.goto('https://cine-plex-2026.netlify.app/')
     const numberCarousels = await page.locator('[data-testid="carousel"]').count()
     expect(numberCarousels).not.toBe(0)
   })
 
   test('Carrossel secundário - deve ser renderizado com arrows funcionais', async ({ page }) => {
-    await page.goto('https://cine-plex.vercel.app/')
+    await page.goto('https://cine-plex-2026.netlify.app/')
     const carousel = page.getByTestId('carousel').first()
     await expect(carousel).toBeVisible()
     await carousel.scrollIntoViewIfNeeded()
@@ -102,7 +102,7 @@ test.describe('Home', () => {
   })
 
   test('Carrossel secundário - deve navegar ao clicar em algum filme', async ({ page }) => {
-    await page.goto('https://cine-plex.vercel.app/')
+    await page.goto('https://cine-plex-2026.netlify.app/')
     const carousel = page.getByTestId('carousel').first()
     await carousel.scrollIntoViewIfNeeded()
     const card = carousel.getByTestId('movie-card-0')
@@ -114,7 +114,7 @@ test.describe('Home', () => {
     await card.dblclick()
     await page.waitForSelector('[data-testid="movie-page-title"]')
 
-    expect(page.url()).not.toBe('https://cine-plex.vercel.app/')
+    expect(page.url()).not.toBe('https://cine-plex-2026.netlify.app/')
     const pageTitle = page.getByTestId('movie-page-title')
     await expect(pageTitle).toBeVisible()
     const pageTitleText = await pageTitle.textContent()

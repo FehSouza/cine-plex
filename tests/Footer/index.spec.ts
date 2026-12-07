@@ -2,13 +2,13 @@ import test, { expect } from '@playwright/test'
 
 test.describe('Footer', () => {
   test('Deve existir footer', async ({ page }) => {
-    await page.goto('https://cine-plex.vercel.app/')
+    await page.goto('https://cine-plex-2026.netlify.app/')
     const footer = page.getByTestId('footer')
     await expect(footer).toBeVisible()
   })
 
   test('Deve existir logo', async ({ page }) => {
-    await page.goto('https://cine-plex.vercel.app/filme/278')
+    await page.goto('https://cine-plex-2026.netlify.app/filme/278')
     const footer = page.getByTestId('footer')
     await footer.scrollIntoViewIfNeeded()
     const logo = footer.getByTestId('logo')
@@ -17,11 +17,11 @@ test.describe('Footer', () => {
 
     await logo.click()
     await page.waitForTimeout(750)
-    expect(page.url()).toBe('https://cine-plex.vercel.app/')
+    expect(page.url()).toBe('https://cine-plex-2026.netlify.app/')
   })
 
   test('Devem existir os menus', async ({ page }) => {
-    await page.goto('https://cine-plex.vercel.app/')
+    await page.goto('https://cine-plex-2026.netlify.app/')
     const footer = page.getByTestId('footer')
     await footer.scrollIntoViewIfNeeded()
     const menus = footer.getByTestId('footer-middle')
@@ -32,7 +32,7 @@ test.describe('Footer', () => {
   })
 
   test('Deve navegar para outra página em uma nova aba - contatos', async ({ page }) => {
-    await page.goto('https://cine-plex.vercel.app/')
+    await page.goto('https://cine-plex-2026.netlify.app/')
     const newPagePromise = page.waitForEvent('popup')
 
     const footer = page.getByTestId('footer')
@@ -53,7 +53,7 @@ test.describe('Footer', () => {
     const date = new Date()
     const year = String(date.getFullYear())
 
-    await page.goto('https://cine-plex.vercel.app/')
+    await page.goto('https://cine-plex-2026.netlify.app/')
     const footer = page.getByTestId('footer')
     await footer.scrollIntoViewIfNeeded()
     const brand = footer.getByTestId('footer-bottom')

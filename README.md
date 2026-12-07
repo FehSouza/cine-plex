@@ -77,4 +77,4 @@ yarn dev
 
 ## Link Vercel
 
-https://cine-plex-lake.vercel.app/
+https://cine-plex-2026.netlify.app/
