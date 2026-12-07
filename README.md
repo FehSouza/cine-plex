@@ -45,6 +45,14 @@ yarn install
 
 &nbsp;
 
+## Configurando as variáveis de ambiente
+
+Copie o arquivo de exemplo para `.env.local` e informe seu token de leitura da API do TMDB em `API_TOKEN`
+
+O endereço base da API já tem como padrão `https://api.themoviedb.org/3`.
+
+&nbsp;
+
 ## Testando a aplicação
 
 <h4>Front-end - Testes unitários</h4>
